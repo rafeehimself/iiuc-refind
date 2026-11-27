@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap');
+@import "tailwindcss";
+
+/* Dark mode is switched by adding the "dark" class to <html> (see ThemeToggle.jsx) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  --mist: #f4f8f6;
+  --card: #ffffff;
+  --ink: #14211b;
+  --line: #d5e0db;
+  --muted: #546760;
+  --tint: #e6f2ec;
+  --brand: #0d4a38;
+  --link: #0d4a38;
+}
+
+.dark {
+  color-scheme: dark;
+  --mist: #0c1713;
+  --card: #13241d;
+  --ink: #e7f1ec;
+  --line: #264036;
+  --muted: #9bb3aa;
+  --tint: #1d3329;
+  --brand: #1f8a67;
+  --link: #6fd9b0;
+}
+
+@theme inline {
+  --color-mist: var(--mist);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-line: var(--line);
+  --color-muted: var(--muted);
+  --color-tint: var(--tint);
+  --color-brand: var(--brand);
+  --color-link: var(--link);
+  --color-brand-dark: #0a3629;
+  --color-gold: #f0b429;
+  --color-gold-ink: #241a00;
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-sans: 'Source Sans 3', system-ui, sans-serif;
+}
+
+body {
+  @apply bg-mist font-sans text-ink antialiased;
+}
